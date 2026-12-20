@@ -28,8 +28,8 @@
     property="og:image"
     content="https://githubfordevelop.github.io/tide-treasure-play/cover.png"
   />
-  <script type="module" crossorigin src="./assets/index-BVbhz1qU.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BgUhlgz9.css">
+  <script type="module" crossorigin src="./assets/index-CZXvS1ZG.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B3nSAopk.css">
 
   <body>
     <header>
@@ -38,10 +38,12 @@
       <button id="sound" aria-label="音效"></button>
     </header>
     <footer>
-      <div id="hint"></div>
+      <div id="status" role="status">
+        <span id="tries"></span><span id="hint"></span>
+      </div>
       <nav>
         <button id="album">
-          <svg viewBox="0 0 32 32">
+          <svg viewBox="0 0 32 32" aria-hidden="true">
             <path
               fill="#ffac58"
               d="M3 7Q10 4 16 9Q22 4 29 7V27Q22 24 16 29Q10 24 3 27Z"
@@ -51,7 +53,7 @@
               d="M5 3Q11 2 16 7Q21 2 27 3V23Q21 22 16 26Q11 22 5 23Z"
             />
             <path d="M16 7V26M8 9L13 11M8 14L13 16M19 12L24 10" /></svg
-          >图鉴 <small id="count"></small>
+          ><span id="finds">图鉴</span><small id="count"></small>
         </button>
         <button id="upgrade">
           <svg viewBox="0 0 32 32">
@@ -59,14 +61,6 @@
             <path fill="#3ecbb9" d="M18 5L22 1L31 10L27 14Z" />
             <path fill="#ddfaff" d="M2 20L10 13L19 22L12 29L2 30Z" /></svg
           ><span id="level"></span>
-        </button>
-        <button id="scan">
-          <svg viewBox="0 0 32 32">
-            <circle cx="16" cy="16" r="14" fill="#098890" />
-            <circle cx="16" cy="16" r="9" stroke="#9effc8" />
-            <path fill="#adffbb" stroke="none" d="M16 16L18 3Q28 5 29 14Z" />
-            <circle cx="11" cy="20" r="3" fill="#ffdb54" /></svg
-          ><span id="radar">探测</span>
         </button>
       </nav>
     </footer>
